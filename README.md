@@ -1,13 +1,23 @@
 # countrycitystatejson
 
+Country, state, and city JSON for Node and the browser. Look up countries, states, provinces, and cities. Install with npm.
+
+## Why it exists
+
 Existing country and city datasets did not share a usable state/province link. [`country-state-city`](https://www.npmjs.com/package/country-state-city) used integer IDs, which made corrections painful (the US list had seven bogus states). This package merges [annexare/Countries](https://github.com/annexare/Countries) with that city/state data and keys records by name so a recompile does not need reindexing.
 
-It ships that data as JSON: every country, its states or provinces, and its cities, plus a small lookup API for Node and the browser. You can list countries, then states, then cities, or search cities by name.
+## What it does
+
+Every country, its states or provinces, and its cities, plus a small lookup API for Node and the browser. You can list countries, then states, then cities, or search cities by name.
 
 ## Install
 
 ```bash
 npm install countrycitystatejson
+```
+
+```bash
+node -e "const {getCities}=require('countrycitystatejson'); console.log(getCities('US','California').slice(0,5))"
 ```
 
 ESM `import` and CJS `require` expose the same API (named exports and a default object). Native Node `import` needs **Node 20.10+**; `require` works on Node 18+.

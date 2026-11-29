@@ -1,7 +1,7 @@
 {
   "name": "countrycitystatejson",
   "version": "26.11.1001",
-  "description": "JSON of the world's countries, states, and cities for Node and the browser. Look up a country, its provinces, and its cities. Install with npm.",
+  "description": "Country, state, and city JSON for Node and the browser. Look up countries, states, provinces, and cities. Install with npm.",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/cjs/index.d.ts",
@@ -94,15 +94,16 @@
     "url": "git+https://github.com/khkwan0/countryCityStateJson.git"
   },
   "keywords": [
-    "country",
-    "city",
-    "state",
-    "province",
+    "country-state-city",
     "json",
+    "countries",
+    "cities",
+    "states",
+    "provinces",
+    "nodejs",
+    "npm",
     "geography",
-    "geodata",
-    "iso-3166",
-    "npm"
+    "typescript"
   ],
   "author": "khkwan0@github.com",
   "license": "MIT",
