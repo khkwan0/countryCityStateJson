@@ -1,31 +1,20 @@
 # countrycitystatejson
 
-JSON data for the world's countries, states/provinces, and cities.
+Existing country and city datasets did not share a usable state/province link. [`country-state-city`](https://www.npmjs.com/package/country-state-city) used integer IDs, which made corrections painful (the US list had seven bogus states). This package merges [annexare/Countries](https://github.com/annexare/Countries) with that city/state data and keys records by name so a recompile does not need reindexing.
 
-[npm](https://www.npmjs.com/package/countrycitystatejson)
+It ships that data as JSON: every country, its states or provinces, and its cities, plus a small lookup API for Node and the browser. You can list countries, then states, then cities, or search cities by name.
 
-## Recent changes
+## Install
 
+```bash
+npm install countrycitystatejson
 ```
-2026-11-10 Merged fixes to Argentina.  (Thanks gerohelguera)
-2026-09-26 Fixed Bangladesh state names.
-2026-08-16 Switched the package license to MIT.
-2026-08-16 Dual CJS/ESM: `import` and `require` both work. `npm run release` date-bumps, commits, pushes, and publishes.
-2026-04-04 Merged fixes to Tucuman province, Argentina.  (Thanks to gerohelguera)
-2025-08-01 Fixed errnoneous states for India, South Africa, and Mexico.  Added correct cities for Ciudad de Mexico
-2025-05-29 Added typescript definitions
-2024-12-29 Fixes to Turkey (Had extra states that don't belong - Thanks Sinan997)
-2023-03-27 Fixes to Maldives
-2023-02-15 More fixes to Australian cities. (Thanks again andrewjdavidson)
-2022-10-21 Fixed some Australian city and state information.  (Thanks andrewjdavidson)
-2021-10-14 Some optimizations
-2021-10-13 Added getCitiesByName method.
-More accurate Nigerian states and cities.  (Thanks TheoOkafor)
-```
-
-## Usage
 
 ESM `import` and CJS `require` expose the same API (named exports and a default object). Native Node `import` needs **Node 20.10+**; `require` works on Node 18+.
+
+[npm](https://www.npmjs.com/package/countrycitystatejson) · [site](https://khkwan0.github.io/countryCityStateJson/)
+
+## Usage
 
 ```js
 import geo, { getCities } from 'countrycitystatejson'
@@ -109,6 +98,25 @@ getCitiesByName('lexington')
 // [ { city: { id, name }, state, country }, ... ]
 ```
 
+## Recent changes
+
+```
+2026-11-10 Merged fixes to Argentina.  (Thanks gerohelguera)
+2026-09-26 Fixed Bangladesh state names.
+2026-08-16 Switched the package license to MIT.
+2026-08-16 Dual CJS/ESM: `import` and `require` both work. `npm run release` date-bumps, commits, pushes, and publishes.
+2026-04-04 Merged fixes to Tucuman province, Argentina.  (Thanks to gerohelguera)
+2025-08-01 Fixed errnoneous states for India, South Africa, and Mexico.  Added correct cities for Ciudad de Mexico
+2025-05-29 Added typescript definitions
+2024-12-29 Fixes to Turkey (Had extra states that don't belong - Thanks Sinan997)
+2023-03-27 Fixes to Maldives
+2023-02-15 More fixes to Australian cities. (Thanks again andrewjdavidson)
+2022-10-21 Fixed some Australian city and state information.  (Thanks andrewjdavidson)
+2021-10-14 Some optimizations
+2021-10-13 Added getCitiesByName method.
+More accurate Nigerian states and cities.  (Thanks TheoOkafor)
+```
+
 ## Developing
 
 Do not add `"type": "module"` to the **root** `package.json` — that would break Jest, `scripts/*.js`, and root `index.js`. ESM is marked only in `dist/esm/package.json`.
@@ -155,10 +163,6 @@ npm run release
 
 That bumps the version to `YY.MM.DDnn` (local date; `nn` is the same-day counter from npm plus the current package version), commits `package.json` and `package-lock.json`, pushes the current branch, and runs `npm publish` (which still runs build / test / smoke). You must already be logged in (`npm login`).
 
-## Why this package
-
-Existing country and city datasets did not share a usable state/province link. [`country-state-city`](https://www.npmjs.com/package/country-state-city) used integer IDs, which made corrections painful (the US list had seven bogus states). This package merges [annexare/Countries](https://github.com/annexare/Countries) with that city/state data and keys records by name so a recompile does not need reindexing.
-
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Package metadata uses MIT and points at https://khkwan0.github.io/countryCityStateJson/.
