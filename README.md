@@ -1,6 +1,6 @@
 # countrycitystatejson
 
-Country, state, and city JSON for Node and the browser. Look up countries, states, provinces, and cities. Install with npm.
+Country, state, and city JSON for Node and the browser. Look up countries, states, provinces, and cities.
 
 ## Why it exists
 

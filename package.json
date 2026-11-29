@@ -1,7 +1,7 @@
 {
   "name": "countrycitystatejson",
   "version": "26.11.2901",
-  "description": "Country, state, and city JSON for Node and the browser. Look up countries, states, provinces, and cities. Install with npm.",
+  "description": "Country, state, and city JSON for Node and the browser. Look up countries, states, provinces, and cities.",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/cjs/index.d.ts",
