@@ -111,6 +111,7 @@ getCitiesByName('lexington')
 ## Recent changes
 
 ```
+2026-11-29 Replaced withdrawn ISO 4217 currency codes (LT, HR, BG, ZM, BY, MR, ST, VE, SL, ZW, CW, SX, CU, EH, US).
 2026-11-10 Merged fixes to Argentina.  (Thanks gerohelguera)
 2026-09-26 Fixed Bangladesh state names.
 2026-08-16 Switched the package license to MIT.

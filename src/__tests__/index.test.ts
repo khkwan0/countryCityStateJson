@@ -63,6 +63,29 @@ describe('Server / default entry (sync full dataset)', () => {
       const country = getCountryInfoByShort('XX')
       expect(country).toBeNull()
     })
+
+    it('should use current ISO 4217 currency codes', () => {
+      const expected: Record<string, string> = {
+        LT: 'EUR',
+        HR: 'EUR',
+        BG: 'EUR',
+        ZM: 'ZMW',
+        BY: 'BYN',
+        MR: 'MRU',
+        ST: 'STN',
+        VE: 'VES',
+        SL: 'SLE',
+        ZW: 'ZWG',
+        CW: 'XCG',
+        SX: 'XCG',
+        CU: 'CUP',
+        EH: 'MAD,DZD,MRU',
+        US: 'USD,USN',
+      }
+      for (const [code, currency] of Object.entries(expected)) {
+        expect(getCountryInfoByShort(code)?.currency).toBe(currency)
+      }
+    })
   })
 
   describe('getStatesByShort', () => {

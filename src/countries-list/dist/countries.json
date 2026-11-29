@@ -245,7 +245,7 @@
     "phone": "359",
     "continent": "EU",
     "capital": "Sofia",
-    "currency": "BGN",
+    "currency": "EUR",
     "languages": [
       "bg"
     ]
@@ -405,7 +405,7 @@
     "phone": "375",
     "continent": "EU",
     "capital": "Minsk",
-    "currency": "BYR",
+    "currency": "BYN",
     "languages": [
       "be",
       "ru"
@@ -582,7 +582,7 @@
     "phone": "53",
     "continent": "NA",
     "capital": "Havana",
-    "currency": "CUC,CUP",
+    "currency": "CUP",
     "languages": [
       "es"
     ]
@@ -604,7 +604,7 @@
     "phone": "5999",
     "continent": "NA",
     "capital": "Willemstad",
-    "currency": "ANG",
+    "currency": "XCG",
     "languages": [
       "nl",
       "pa",
@@ -753,7 +753,7 @@
     "phone": "212",
     "continent": "AF",
     "capital": "El Aaiún",
-    "currency": "MAD,DZD,MRO",
+    "currency": "MAD,DZD,MRU",
     "languages": [
       "es"
     ]
@@ -1121,7 +1121,7 @@
     "phone": "385",
     "continent": "EU",
     "capital": "Zagreb",
-    "currency": "HRK",
+    "currency": "EUR",
     "languages": [
       "hr"
     ]
@@ -1520,7 +1520,7 @@
     "phone": "370",
     "continent": "EU",
     "capital": "Vilnius",
-    "currency": "LTL",
+    "currency": "EUR",
     "languages": [
       "lt"
     ]
@@ -1729,7 +1729,7 @@
     "phone": "222",
     "continent": "AF",
     "capital": "Nouakchott",
-    "currency": "MRO",
+    "currency": "MRU",
     "languages": [
       "ar"
     ]
@@ -2318,7 +2318,7 @@
     "phone": "232",
     "continent": "AF",
     "capital": "Freetown",
-    "currency": "SLL",
+    "currency": "SLE",
     "languages": [
       "en"
     ]
@@ -2385,7 +2385,7 @@
     "phone": "239",
     "continent": "AF",
     "capital": "São Tomé",
-    "currency": "STD",
+    "currency": "STN",
     "languages": [
       "pt"
     ]
@@ -2407,7 +2407,7 @@
     "phone": "1721",
     "continent": "NA",
     "capital": "Philipsburg",
-    "currency": "ANG",
+    "currency": "XCG",
     "languages": [
       "nl",
       "en"
@@ -2657,7 +2657,7 @@
     "phone": "1",
     "continent": "NA",
     "capital": "Washington D.C.",
-    "currency": "USD,USN,USS",
+    "currency": "USD,USN",
     "languages": [
       "en"
     ]
@@ -2714,7 +2714,7 @@
     "phone": "58",
     "continent": "SA",
     "capital": "Caracas",
-    "currency": "VEF",
+    "currency": "VES",
     "languages": [
       "es"
     ]
@@ -2848,7 +2848,7 @@
     "phone": "260",
     "continent": "AF",
     "capital": "Lusaka",
-    "currency": "ZMK",
+    "currency": "ZMW",
     "languages": [
       "en"
     ]
@@ -2859,7 +2859,7 @@
     "phone": "263",
     "continent": "AF",
     "capital": "Harare",
-    "currency": "ZWL",
+    "currency": "ZWG",
     "languages": [
       "en",
       "sn",
